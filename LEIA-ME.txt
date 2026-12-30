@@ -1,0 +1,22 @@
+# Téc Seg Rum — projeto Android
+
+Este projeto empacota o jogo HTML enviado como um aplicativo Android usando WebView local.
+A logo enviada foi configurada como ícone do aplicativo e a imagem da fábrica como tela de carregamento.
+
+## Como gerar o APK no Android Studio
+
+1. Instale o Android Studio no computador.
+2. Extraia esta pasta ZIP.
+3. No Android Studio, escolha **Open** e selecione a pasta `TecSegRumAndroid`.
+4. Aguarde a sincronização do Gradle e aceite instalar os componentes Android SDK solicitados.
+5. Conecte um celular Android com Depuração USB ativada ou use um emulador.
+6. Clique em **Run** para testar.
+7. Para gerar o APK: **Build > Build Bundle(s) / APK(s) > Build APK(s)**.
+8. O APK de teste normalmente ficará em `app/build/outputs/apk/debug/app-debug.apk`.
+
+## Observações importantes
+
+- O jogo abre dentro do aplicativo, em tela cheia, sem barra de endereço do navegador.
+- O WebView mantém o armazenamento local do jogo (`localStorage`) entre aberturas no mesmo app.
+- O arquivo 3D `assets/models/Sir_Quack_Pato_de_Cartola.glb` não veio junto com os arquivos recebidos. Se o jogo depender dele, o pato 3D poderá não carregar até esse arquivo ser colocado em `app/src/main/assets/assets/models/`.
+- Esta entrega é o projeto-fonte Android pronto para abrir no Android Studio; não é um APK já compilado. A compilação requer Android SDK/Gradle no Android Studio.

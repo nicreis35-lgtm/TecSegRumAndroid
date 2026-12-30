@@ -1,0 +1,46 @@
+# Téc Seg Rum — gerar APK usando somente o celular Android
+
+Este projeto já inclui o jogo HTML, a logo como ícone e a imagem da fábrica como tela de carregamento.
+Você pode pedir a compilação do APK pela nuvem usando o GitHub, sem instalar Android Studio no celular.
+
+## Etapa 1 — Criar uma conta e um repositório no GitHub
+
+1. No celular, abra https://github.com/ e entre ou crie uma conta.
+2. Toque no botão **+** e escolha **New repository**.
+3. Dê o nome `TecSegRumAndroid`.
+4. Marque **Private** (recomendado) ou Public.
+5. Toque em **Create repository**.
+
+## Etapa 2 — Enviar os arquivos do projeto
+
+1. Abra o repositório recém-criado.
+2. Use **Add file > Upload files**.
+3. Extraia o ZIP do projeto no celular usando o gerenciador de arquivos.
+4. Envie o conteúdo da pasta `TecSegRumAndroid` para o repositório, incluindo a pasta oculta `.github`.
+5. Faça o commit dos arquivos.
+
+Importante: a pasta `.github/workflows/build-apk.yml` precisa estar no repositório exatamente nesse caminho para a compilação automática aparecer.
+
+## Etapa 3 — Gerar o APK
+
+1. No repositório, abra a aba **Actions**.
+2. Se aparecer uma confirmação para habilitar Actions, aceite.
+3. Selecione **Gerar APK do Téc Seg Rum**.
+4. Toque em **Run workflow** e confirme em **Run workflow**.
+5. Aguarde o processo terminar com um símbolo verde.
+
+## Etapa 4 — Baixar e instalar
+
+1. Abra a execução concluída.
+2. Desça até **Artifacts**.
+3. Baixe `Tec-Seg-Rum-APK`.
+4. Extraia o ZIP baixado para encontrar `app-debug.apk`.
+5. Toque no APK para instalar. Se o Android pedir, permita instalar apps dessa fonte.
+6. Abra **Téc Seg Rum** na tela inicial.
+
+## Observações
+
+- A compilação acontece nos servidores do GitHub; não é necessário Android Studio no celular.
+- O APK gerado é uma versão de teste (debug), adequada para instalar e testar no seu aparelho.
+- O arquivo 3D `Sir_Quack_Pato_de_Cartola.glb` não foi incluído nos arquivos recebidos. Se ele for necessário, adicione-o em `app/src/main/assets/assets/models/Sir_Quack_Pato_de_Cartola.glb` antes de compilar.
+- Para uma versão de publicação na Play Store, será necessário preparar uma versão assinada (release) separadamente.
